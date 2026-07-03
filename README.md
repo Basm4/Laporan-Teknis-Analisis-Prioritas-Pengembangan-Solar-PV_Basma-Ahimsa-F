@@ -1,6 +1,6 @@
 # [Laporan Teknis Analisis Prioritas Pengembangan Solar PV_Basma Ahimsa F]
 
-Repositori ini berisi seluruh kode program, data turunan, output visual, dan laporan teknis untuk proyek [Nama Proyek/Mata Kuliah Anda].
+Repositori ini berisi seluruh kode program, data turunan, output visual, dan laporan teknis untuk proyek [Final Technical Assessment 2].
 
 ## 📂 Struktur Repositori
 * `data/` : Berisi file data hasil olahan (`.csv`/`.xlsx`).
