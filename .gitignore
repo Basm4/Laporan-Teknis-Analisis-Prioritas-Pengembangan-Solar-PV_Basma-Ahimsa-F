@@ -1,0 +1,12 @@
+# Mengabaikan folder cache Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+
+# Mengabaikan file sistem komputer
+.DS_Store
+Thumbs.db
+
+# Mengabaikan file data jika ukurannya terlalu besar (Opsional)
+# Jika file data Anda di bawah 10MB, baris di bawah ini boleh dihapus/dihapus tanda pagarnya
+# data/data_mentah_besar.csv
